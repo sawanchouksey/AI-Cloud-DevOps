@@ -1,0 +1,8 @@
+I am a technology professional with expertise in cloud architecture
+and AI/ML engineering.
+
+My background includes building scalable cloud-native applications,
+implementing CI/CD pipelines, and deploying AI solutions in production.
+
+Currently, I'm focused on leveraging AWS services including Bedrock,
+Lambda, and modern infrastructure-as-code practices.
